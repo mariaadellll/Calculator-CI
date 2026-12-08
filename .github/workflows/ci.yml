@@ -21,4 +21,5 @@ jobs:
           python-version: '3.x'
 
       - name: Run unit tests
+        working-directory: ./Calculator-CI
         run: python -m unittest discover -s tests -v
